@@ -11,12 +11,12 @@ It exists because "ask an AI to rewrite my resume" is great for one round and te
 
 ## Quick start
 
-You need Python 3.9+ and [Claude Code](https://claude.com/claude-code), and you should be comfortable pasting a few commands into a terminal (or asking Claude Code to run them for you). Replace `<this repo>` with this repository's URL. Works on macOS, Linux and Windows (Git Bash or WSL).
+You need Python 3.9+ and [Claude Code](https://claude.com/claude-code), and you should be comfortable pasting a few commands into a terminal (or asking Claude Code to run them for you). Works on macOS, Linux and Windows (Git Bash or WSL).
 
 **1. Install, and create your workspace.** The workspace is a private folder of your own, outside this repo, where your facts, resumes and notes live. The name is yours to pick.
 
 ```bash
-git clone <this repo> && cd tailor-resume
+git clone https://github.com/maggiehays/tailor-resume.git && cd tailor-resume
 tools/setup.sh --install-skills      # local Python environment and Chromium (for building PDFs) inside tools/, plus five skills copied into ~/.claude/skills (rerun after a `git pull`)
 python3 tools/new_workspace.py ~/resume-workspace
 cd ~/resume-workspace && claude
