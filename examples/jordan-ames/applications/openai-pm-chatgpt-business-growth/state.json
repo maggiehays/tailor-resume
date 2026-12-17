@@ -1,0 +1,81 @@
+{
+ "company": "OpenAI (example fixture)",
+ "role": "Product Manager, ChatGPT Business Growth",
+ "state": "waiting-on-you",
+ "latest": "v3",
+ "submitted": null,
+ "versions": [
+  {
+   "v": "v1",
+   "date": "2026-12-16",
+   "hm": 5.0,
+   "ats": 75,
+   "pages": 1
+  },
+  {
+   "v": "v2",
+   "date": "2026-12-16",
+   "hm": 5.5,
+   "ats": 84,
+   "pages": 1
+  },
+  {
+   "v": "v3",
+   "date": "2026-12-17",
+   "hm": null,
+   "ats": null,
+   "pages": 1
+  }
+ ],
+ "requirements": [
+  {
+   "n": 1,
+   "req": "6+ yrs PM, measurable growth in self-serve SaaS",
+   "status": "met",
+   "evidence": "9 yrs; trial conversion +11%, expansion +18%, activation 41% to 63% (facts/tallyfield.md)",
+   "q": null
+  },
+  {
+   "n": 2,
+   "req": "Owned a growth problem from strategy to launch to iteration",
+   "status": "met",
+   "evidence": "Activation (Paperlane), conversion (invoicing), expansion (pricing), churn (health score)",
+   "q": null
+  },
+  {
+   "n": 3,
+   "req": "Analytical; fluent in experimentation, funnel and cohort metrics",
+   "status": "partial",
+   "evidence": "Funnel analysis (Paperlane 52% drop-off), Looker dashboard owner; A/B tests unsourced",
+   "q": "q-2026-12-16-ab-tests"
+  },
+  {
+   "n": 4,
+   "req": "Empathy for business users; simplifies a journey",
+   "status": "met",
+   "evidence": "40 customer interviews; guided invoice builder",
+   "q": null
+  },
+  {
+   "n": 5,
+   "req": "Works with technical and nontechnical partners; influence without authority",
+   "status": "met",
+   "evidence": "Finance, Engineering, Sales, Support, data team",
+   "q": null
+  },
+  {
+   "n": 6,
+   "req": "Distribution / small-business reach",
+   "status": "missing",
+   "evidence": "Customer base is small businesses; no partner or distribution work sourced",
+   "q": "q-2026-12-16-partners"
+  },
+  {
+   "n": 7,
+   "req": "AI products / the company mission",
+   "status": "missing",
+   "evidence": "None; never claim (facts/profile.md)",
+   "q": null
+  }
+ ]
+}

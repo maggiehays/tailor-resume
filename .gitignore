@@ -1,0 +1,9 @@
+tools/.venv/
+tools/node_modules/
+.preview/
+**/resume.html
+**/cover-letter.html
+__pycache__/
+.DS_Store
+# your own workspace: never commit personal facts
+my-resume/

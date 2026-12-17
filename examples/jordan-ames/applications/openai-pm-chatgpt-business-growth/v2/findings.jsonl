@@ -1,0 +1,5 @@
+{"id": "v2-factcheck-1", "by": "factcheck", "sev": "high", "where": "Summary", "issue": "'Five years' overstates; facts say nearly five", "fix": "'nearly five years'", "disposition": "applied"}
+{"id": "v2-factcheck-2", "by": "factcheck", "sev": "high", "where": "Pricing bullet", "issue": "Credit for the pricing proposal wording", "fix": "Finance owned the revenue model; Jordan owned the proposal and rollout", "disposition": "applied"}
+{"id": "v2-ats-1", "by": "ats", "sev": "high", "where": "Whole page", "issue": "No experimentation; the posting's central theme", "fix": "Needs the user's answer", "disposition": "asked", "reason": "See q-2026-12-16-ab-tests"}
+{"id": "v2-ats-2", "by": "ats", "sev": "low", "where": "Contact line", "issue": "Extracts with trailing separators", "fix": "Change contact line", "disposition": "declined", "reason": "Template controls it; low risk"}
+{"id": "v2-ats-3", "by": "ats", "sev": "low", "where": "Keywords", "issue": "'customer conversations' could mirror 'Customer interviews'", "fix": "Optional wording", "disposition": "declined", "reason": "Posting wording for something already said"}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<!-- Fonts: Adobe's official static (non-variable) TTFs in tools/fonts/ (SIL OFL). Variable web fonts print as Type3 in Chrome,
+     which ATS parsers and copy/paste can't read cleanly. __FONT_DIR__ is filled in by the builders. -->
+<style>
+  @font-face { font-family: "Source Sans 3"; src: url("__FONT_DIR__/SourceSans3-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Source Sans 3"; src: url("__FONT_DIR__/SourceSans3-Semibold.ttf") format("truetype"); font-weight: 600; font-style: normal; }
+  @font-face { font-family: "Source Sans 3"; src: url("__FONT_DIR__/SourceSans3-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+  @font-face { font-family: "Source Sans 3"; src: url("__FONT_DIR__/SourceSans3-It.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Source Serif 4"; src: url("__FONT_DIR__/SourceSerif4-Semibold.ttf") format("truetype"); font-weight: 600; font-style: normal; }
+</style>
+<style>
+  :root {
+    --ink: #1e1e1e;          /* body text */
+    --ink-2: #3f3f3f;        /* secondary text */
+    --muted: #767473;        /* bullet dots, separators */
+    --accent: __ACCENT__;       /* the single accent: resume-kit.ini accent_color */
+  }
+  @page { size: __PAGE_SIZE__; margin: __MARGIN__; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+    font-size: __BODY_PT__;
+    line-height: __LINE_HEIGHT__;
+    font-kerning: normal;
+  }
+  p { margin: 0; }
+  strong { font-weight: 700; }
+  .sep { color: var(--ink-2); white-space: pre; }
+  a { color: inherit; text-decoration: none; }
+  a.lnk { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 0.5pt; text-underline-offset: 1.5pt; }
+
+  /* ---------- Name block ---------- */
+  header.name-block { margin-bottom: 8pt; }
+  header h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 600;
+    font-size: 24pt;
+    line-height: 1.05;
+    letter-spacing: -0.2pt;
+    color: var(--accent);
+    margin: 0 0 3pt;
+  }
+  header .tagline { font-size: 10.5pt; color: var(--ink); font-weight: 600; margin-bottom: 2pt; }
+  header .contact { font-size: 9.5pt; color: var(--ink-2); }
+  header .contact .ci { white-space: nowrap; }
+  header .contact .ic { width: 0.95em; height: 0.95em; vertical-align: -0.12em; margin-right: 0.3em; color: var(--accent, currentColor); }
+
+  /* ---------- Section heads ---------- */
+  section { margin-top: __SECTION_GAP__; }
+  h2 {
+    font-size: 10pt;
+    font-weight: 700;
+    letter-spacing: 0.7pt;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 7pt;
+    padding-bottom: 3pt;
+    border-bottom: __H2_RULE__;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* ---------- Skills: one inline group per line, hanging indent ---------- */
+  .skills .group { padding-left: 13pt; text-indent: -13pt; margin-bottom: 3pt; break-inside: avoid; }
+  .skills .group:last-child { margin-bottom: 0; }
+  .skills .label { font-weight: 700; color: var(--ink); }
+  .skills .items { color: var(--ink-2); }
+  .skills .kw { white-space: nowrap; }
+
+  /* ---------- Roles ---------- */
+  .employer-entry { margin-top: __ROLE_GAP__; }
+  .employer-entry:first-of-type { margin-top: 0; }
+  .role-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12pt;
+    break-after: avoid;
+    page-break-after: avoid;
+    break-inside: avoid;
+  }
+  .role-line h3 { margin: 0; font-size: 11pt; font-weight: 700; color: var(--ink); }
+  .role-line .company { font-weight: 700; color: var(--ink); }
+  .role-line .dates { font-size: 9.5pt; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .scope {
+    margin-top: 2pt;
+    color: var(--ink);
+    font-style: italic;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Experience types (#### lines): look set by experience_type_style in resume-kit.ini (tinted | plain | rule) */
+  .exp-type {
+    margin-top: __TYPE_GAP__;
+    font-size: 9.5pt;
+    color: var(--ink-2);
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .exp-type strong { color: var(--accent); font-weight: 700; }
+  __TYPE_STYLE__
+  .role-line + .exp-type { margin-top: 3pt; }
+  .exp-type + ul { margin-top: 3pt; }
+  .sec-summary p + p { margin-top: 5pt; }
+  .sec-speaking-writing, .sec-education { font-size: 9.5pt; }
+
+  /* ---------- Bullets with hanging indent ---------- */
+  ul { margin: __UL_TOP__ 0 0; padding: 0; list-style: none; }
+  li {
+    position: relative;
+    padding-left: __LI_INDENT__;
+    margin-bottom: __LI_GAP__;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  li:last-child { margin-bottom: 0; }
+  __BULLET_STYLE__
+
+  /* ---------- Back matter ---------- */
+  .entries .entry { margin-bottom: 3pt; break-inside: avoid; }
+  .entries .entry:last-child { margin-bottom: 0; }
+  .entry .meta { color: var(--ink-2); }
+
+  /* ---------- PDF reading order ----------
+     Chrome paints tinted/positioned boxes in separate layers, so text extractors (pypdf, many ATS parsers)
+     read experience-type lines, page-2 job headers and the back matter out of order. Isolating each block keeps
+     the text in document order; the tint moves to a pseudo-element so it still looks identical. */
+  .employer-entry, .back, .back section { position: relative; isolation: isolate; }
+  /* No ligatures: "ff"/"fi" glyphs extract as single characters ("Staﬀ"), which breaks ATS keyword matching. */
+  body { font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
+</style>
+</head>
